@@ -1,5 +1,8 @@
 # Samsung Galaxy A32 BakaSU Kernel
 
+폰 화면이 나가서 테스트를 못해요 ㅠㅠ 기부좀 해주세요
+0x50bC8F3641cEe851f425cA347e769c7C45AD36e7 USDT BSC
+
 Custom Android kernel for the **Samsung Galaxy A32 4G (SM-A325 series)**, based on the Samsung MT6768 kernel source and integrated with **BakaSU** and **SUSFS**.
 
 This kernel is intended for the SM-A325 family, including regional variants such as the SM-A325N and SM-A325F. It has been tested on the SM-A325N. Compatibility with every regional variant, firmware release, and ROM cannot be guaranteed.
